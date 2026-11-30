@@ -13,8 +13,9 @@
   - **가상환경 생성 및 활성화:**
 
   ```bash
-  python -m venv orange_env
-  orange_env\Scripts\activate
+  cd orange3
+  uv venv
+  .venv\Scripts\activate
   ```
 
   - **활성화된 (orange_env) 가상환경 내부에 직접 설치:**
